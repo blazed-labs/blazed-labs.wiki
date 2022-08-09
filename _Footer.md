@@ -1,1 +1,1 @@
-[Blazed World](https://blazed.world/)
+[Blazed World](https://blazed.world/) | [User Portal](https://blazed.monster/)
