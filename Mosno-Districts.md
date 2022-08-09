@@ -1,7 +1,7 @@
 ![District Map](https://raw.githubusercontent.com/blazed-labs/blazed-labs/main/district-maps/mosno-district-map.png "District Map")
-# 1. Financial District
-# 2. Shopping District
-# 3. Onix Village
-# 4. Appleton
-# 5. Office District
-# 6. North Mosno
+# 1. [Financial District](https://blazed.city/d/index.html?c=mosno&d=1)
+# 2. [Shopping District](https://blazed.city/d/index.html?c=mosno&d=2)
+# 3. [Onix Village](https://blazed.city/d/index.html?c=mosno&d=3)
+# 4. [Appleton](https://blazed.city/d/index.html?c=mosno&d=4)
+# 5. [Office District](https://blazed.city/d/index.html?c=mosno&d=5)
+# 6. [North Mosno](https://blazed.city/d/index.html?c=mosno&d=6)
