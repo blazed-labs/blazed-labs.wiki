@@ -1,0 +1,1 @@
+[Blazed World](https://blazed.world/)
