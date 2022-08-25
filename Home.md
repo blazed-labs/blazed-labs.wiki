@@ -1,5 +1,7 @@
 [![Join the Blazed Nation](https://blazed.sirv.com/blazed-labs/Github-Wiki-Intro.png "Join the Blazed Nation Today!")](https://blazed.world/register.html)
-Blazed Labs LLC is a software development company based out of Ocean City, NJ.
+
+## Who are we?
+[Blazed Labs LLC](https://blazedlabs.com/) is a software development company based out of Ocean City, NJ.
 
 ## Principality
 Our digital estate is partly federated, which means it organizes its operation based on governing policy. The main principality is the Blazed Nation. This consists of the following cities:
