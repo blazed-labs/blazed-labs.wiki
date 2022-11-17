@@ -52,8 +52,7 @@ input[type=search]:focus, input[type=url]:focus, textarea:focus {
 
 And, define the fonts for the page:
 ```css
-body { margin: 0; 
-    /*font-family: Roboto, "Helvetica Neue", sans-serif;*/ 
+body { 
     font-family: 'Hind Vadodara', sans-serif;
 }
 
