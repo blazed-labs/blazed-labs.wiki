@@ -1,5 +1,0 @@
-![District Map](https://raw.githubusercontent.com/blazed-labs/blazed-labs/main/district-maps/ferringwood-district-map.png "District Map")
-# 1. [Plumb Acres](https://blazed.city/d/index.html?c=ferringwood&d=1)
-# 2. [Amber Heights](https://blazed.city/d/index.html?c=ferringwood&d=2)
-# 3. [Greensprings](https://blazed.city/d/index.html?c=ferringwood&d=3)
-# 4. [Jasper's Village](https://blazed.city/d/index.html?c=ferringwood&d=4)
