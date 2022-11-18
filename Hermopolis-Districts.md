@@ -1,5 +1,0 @@
-![District Map](https://raw.githubusercontent.com/blazed-labs/blazed-labs/main/district-maps/hermopolis-district-map.png "District Map")
-# 1. [Emerald Gardens](https://blazed.city/d/index.html?c=hermopolis&d=1)
-# 2. [Hermes Circle](https://blazed.city/d/index.html?c=hermopolis&d=2)
-# 3. [Thoth Beach](https://blazed.city/d/index.html?c=hermopolis&d=3)
-# 4. [East Hermopolis](https://blazed.city/d/index.html?c=hermopolis&d=4)
