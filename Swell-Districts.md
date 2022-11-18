@@ -1,6 +1,0 @@
-![District Map](https://raw.githubusercontent.com/blazed-labs/blazed-labs/main/district-maps/swell-district-map.png "District Map")
-# 1. [Real Estate Village](https://blazed.city/d/index.html?c=swell&d=1)
-# 2. [Arts District](https://blazed.city/d/index.html?c=swell&d=2)
-# 3. [Science District](https://blazed.city/d/index.html?c=swell&d=3)
-# 4. [Media Ward](https://blazed.city/d/index.html?c=swell&d=4)
-# 5. [Sunshine Park](https://blazed.city/d/index.html?c=swell&d=5)
