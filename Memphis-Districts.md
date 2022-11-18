@@ -1,5 +1,0 @@
-![District Map](https://raw.githubusercontent.com/blazed-labs/blazed-labs/main/district-maps/memphis-district-map.png "District Map")
-# 1. [Orbital Beach](https://blazed.city/d/index.html?c=memphis&d=1)
-# 2. [Edgar Village](https://blazed.city/d/index.html?c=memphis&d=2)
-# 3. [Galloway](https://blazed.city/d/index.html?c=memphis&d=3)
-# 4. [Crafters Town](https://blazed.city/d/index.html?c=memphis&d=4)
