@@ -24,7 +24,7 @@ The standard solution offered by Blazed Labs is the Blazed One solution.
 - [Concrete Games](https://blazed.games/)
 
 ## 2022-2023 Startups
-These sites are being started up between 2022-2023 (persistent upon their respective project bonding cycles), they will be sold on [Flippa.com](https://flippa.com) once their respective projects' reach "maturity".
+These sites are being started up between 2022-2023.
 - [Munch Magazine](https://munch-mag.com/)
 - [Beez](https://beez.top/)
 - [Ixis](https://ixis.space/)
