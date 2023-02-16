@@ -21,5 +21,5 @@ With semantic HTML comes purpose-based rules for when to use what. In these stan
 </body>
 ```
 Whereas:
-* <section>, <header>, <footer> must NEVER be used in any place other than the "root" of the body.
-* <article> may be used to denote a common component, different from a <div>
+* &lt;section>, &lt;header>, &lt;footer> must NEVER be used in any place other than the "root" of the body.
+* &lt;article> may be used to denote a common component, different from a &lt;div>
