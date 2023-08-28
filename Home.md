@@ -1,4 +1,4 @@
-[![Join the Blazed Nation](https://blazed.sirv.com/blazed-labs/Github-Wiki-Intro.png "Join the Blazed Nation Today!")](https://blazed.world/register.html)
+
 
 ## Who are we?
 [Blazed Labs LLC](https://blazedlabs.com/) is a software development company based out of Ocean City, NJ.
