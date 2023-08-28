@@ -1,1 +1,1 @@
-[Blazed World](https://blazed.world/) | [Blazed City](https://blazed.city/)
+[Blazed Labs](https://blazedlabs.com/) | [Blazed City](https://blazed.city/)
